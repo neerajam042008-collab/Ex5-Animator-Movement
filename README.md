@@ -1,11 +1,56 @@
-# Ex5-Animator-Movement
+Ex5-Animator-Movement
+Name: NEERAJA MADASAMY
+Reg No: 212225240099
+Aim:
+To develop a animator movement for a player using unity.
 
-## Aim:
+Algorithm:
+Step 1:
+Import necessary models.
 
-## Algorithm:
+Step 2:
+Right-click -> Create -> Animator Controller.
 
-## Program:
+Step 3:
+Open Animator window, define states (Idle, Run, Jump, etc.).
 
-## Output:
+Step 4:
+Use keyframes or Unity's Animation tools to animate transitions between states.
 
-## Result:
+Step 5:
+Drag Animator Controller to the GameObject in the Inspector.
+
+Program:
+PlayerController:
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class script : MonoBehaviour
+{
+    public Animator animator;
+    public float inx;
+    public float iny;
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        animator = this.gameObject.GetComponent<Animator>();
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        inx = Input.GetAxis("Horizontal");
+        iny = Input.GetAxis("Vertical");
+        animator.SetFloat("inx",inx);
+        animator.SetFloat("inY",iny);
+    }
+}
+Output:
+<img width="1484" height="714" alt="image" src="https://github.com/user-attachments/assets/4d5fa9da-bb33-4eb3-b230-5eaa8c2b97a7" />
+
+
+Result:
+An animator movement for a player using unity is developed successfully.
